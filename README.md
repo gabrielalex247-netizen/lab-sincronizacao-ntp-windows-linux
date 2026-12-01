@@ -46,10 +46,10 @@ ntpq -p
 ## Evidencias de Execucao
 
 ### Sincronizacao NTP no Windows
-![Sincronizacao NTP no Windows](<Captura de tela 2026-10-02 083105>)
+![Sincronizacao NTP no Windows](<Captura de tela 2026-10-02 083105.png>)
 
 ### Verificacao da sincronizacao NTP via Linux
-![Verificacao da sincronizacao NTP via Linux](<Captura de tela 2026-10-02 112126>)
+![Verificacao da sincronizacao NTP via Linux](<Captura de tela 2026-10-02 112126.png>)
 
 ---
 
